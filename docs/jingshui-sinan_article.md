@@ -18,7 +18,7 @@
 
 ![下载和使用流程](../assets/delivery-flow.svg)
 
-[打开下载发行页](https://github.com/FightingThrones/jingshui-sinan-download/releases/tag/v7.0.5)，下载 Windows 10 / 11 x64 安装包。从独立官方渠道核对签名、公钥指纹和校验值后，完整解压，运行 `静水司南.exe`，然后按包内图解手册操作。行情、托管 AI 和试用状态以软件界面为准。验证不通过时不要运行。
+[打开下载发行页](https://github.com/FightingThrones/jingshui-sinan-download/releases/latest)，下载 Windows 10 / 11 x64 安装包。从独立官方渠道核对签名、公钥指纹和校验值后，完整解压，运行 `静水司南.exe`，然后按包内图解手册操作。行情、托管 AI 和试用状态以软件界面为准。验证不通过时不要运行。
 
 ## 交付与公开边界
 

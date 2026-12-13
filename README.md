@@ -2,7 +2,7 @@
 
 静水司南是面向 A 股自主研究用户的 Windows 投研工作台。它把行情、板块、盘后复盘和多视角 AI 研究放到同一个界面，方便从市场现象追到可核对的数据和证据。
 
-**[下载 v7.0.5（Windows 10 / 11，64 位）](https://github.com/FightingThrones/jingshui-sinan-download/releases/tag/v7.0.5)** · **[官网下载页](https://ailife.ren/#software-download)** · [产品介绍](docs/jingshui-sinan_article.md)
+**[下载最新版（Windows 10 / 11，64 位）](https://github.com/FightingThrones/jingshui-sinan-download/releases/latest)** · **[官网下载页](https://ailife.ren/#software-download)** · [产品介绍](docs/jingshui-sinan_article.md)
 
 ## 能力一览
 
@@ -30,7 +30,7 @@
 
 - **Windows 提示未知发布者？** 本产品提供的是发行 ZIP 签名，不是 Windows 发布者证书。不要关闭系统防护；如签名或指纹不一致，不要运行。
 - **下载慢？** 安装包由 GitHub Releases 分发，官网指向同一文件。实际速度因网络而异。
-- **GitHub 自动生成的 Source code 是安装包吗？** 不是。请下载发行资产中的 `JingShuiSiNan-v7.0.5-Win10-x64.zip`。
+- **GitHub 自动生成的 Source code 是安装包吗？** 不是。请下载发行资产中以 `-Win10-x64-Lite.zip` 结尾的安装包。
 
 ## 公开范围与授权
 
