@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!docs/
+docs/*
+!docs/jingshui-sinan_article.md
+!assets/
+assets/*
+!assets/architecture.svg
+!assets/delivery-flow.svg
+!assets/official-download-qrcode.png
